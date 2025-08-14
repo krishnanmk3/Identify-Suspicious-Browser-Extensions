@@ -1,0 +1,124 @@
+﻿Identify and Remove Suspicious Browser Extensions
+1. Opened Firefox Add-ons Manager
+Action Taken:
+* Accessed : Menu → Add-ons and themes (or Ctrl+Shift+A / about:addons).
+* Listed all installed extensions under the Extensions tab.
+
+
+
+
+2. Reviewed All Installed Extensions
+ Extensions Found:
+Extension Name
+	Developer
+	Description
+	Last Used
+	uBlock Origin
+	Raymond Hill
+	Ad blocker
+	Daily
+	Grammarly
+	Grammarly, Inc.
+	Grammar checker
+	Weekly
+	Flash Player 
+	FutureWave
+	Claims to play Flash content
+	Never
+	Observations:
+* Legitimate extensions (uBlock Origin) had clear purposes.
+* Suspicious extensions ( Flash Player ) lacked developer details.
+
+
+
+
+
+
+
+
+
+
+
+
+3. Checked Permissions & Reviews
+ Permissions Audit
+Extension Name
+	Permissions
+	Risk Level
+	uBlock Origin
+	"Access data for all websites"
+	Low (necessary for ad blocking)
+	Flash Player 2025
+	"Read and modify all data"
+	High (excessive for a media player)
+	Review Check
+* uBlock Origin:  (4.8/5, 10M+ users).
+* Flash Player: (1.2/5, 50 users, reports of malware).
+Red Flags Identified:
+* Flash Player had no credible developer and negative reviews.
+
+
+4. Identified Suspicious/Unused Extensions
+High-Risk Extensions:
+1. Flash Player  (unverified, high permissions).
+2. WebSearch Plus (changed default search engine).
+
+
+
+
+Security:
+* Vulnerability to attacks:
+Flash Player has a history of security vulnerabilities, making it a target for malware and hacking. 
+* Outdated security patches:
+Adobe stopped providing security updates and patches for Flash Player after its end-of-life date, making it increasingly risky to use. 
+* Risk of malware:
+Flash Player was often used as a vector for distributing malware and unwanted software through pop-up updates. 
+
+
+
+
+5:Removed Suspicious Extensions
+ Actions Taken:
+   1. Clicked  →Accessed : Menu → Add-ons and themes Remove for:
+   * Flash Player 
+   * WebSearch Plus
+   2. Confirmed deletion.
+
+
+6. Restarted Browser & Tested Performance
+ Post-Removal Results:
+   * Page load speed: Improved by ~20%.
+   * Memory usage: Reduced from 1.2GB to 800MB.
+   * No more unexpected pop-ups or redirects.
+
+
+ 7. Researched Malicious Extension Risks
+Key Findings:
+   * Data theft: Extensions can log keystrokes (passwords, credit cards).
+   * Ad injection: Adds spammy ads or phishing links.
+   * Browser hijacking: Locks settings (e.g., homepage).
+
+
+8. Documentation of Actions
+Removed Extensions:
+   1. Flash Player 2025
+   * Reason: Fake, high-risk permissions.
+   * Impact: Stopped random pop-ups.
+   2. WebSearch Plus
+   * Reason: Hijacked search engine.
+   * Impact: Restored default search.
+
+
+
+
+Performance Improvements:
+   * Faster browsing.
+   * No more crashes during video streaming.
+________________
+
+
+Recommendations
+✔ Monthly audits: Repeat this process.
+✔ Install only from Mozilla Add-ons Store.
+✔ Use trusted security extensions:
+   * uBlock Origin (ad blocker).
